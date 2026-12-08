@@ -1,94 +1,94 @@
 {
-    "last_updated": "2026-12-08 04:48:01",
+    "last_updated": "2026-12-08 17:39:33",
     "total_deals": 13,
     "deals": [
         {
             "id": "gh_real_1",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (JavaScript)",
-            "metrics": "⭐ 70 / 🍴 0",
+            "type": "Micro-SaaS / Ready Code (None)",
+            "metrics": "⭐ 50 / 🍴 27",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-08 04:48",
-            "link": "https://github.com/wangyuchen5110/opencodeplugginprogram"
+            "timestamp": "2026-12-08 17:39",
+            "link": "https://github.com/hibbitts-design/docsify-open-course-starter-kit"
         },
         {
             "id": "gh_real_2",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Java)",
-            "metrics": "⭐ 33 / 🍴 9",
+            "type": "Micro-SaaS / Ready Code (Python)",
+            "metrics": "⭐ 1013 / 🍴 206",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-08 04:48",
-            "link": "https://github.com/flowlogix/flowlogix"
+            "timestamp": "2026-12-08 17:39",
+            "link": "https://github.com/pytorch/helion"
         },
         {
             "id": "gh_real_3",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Go)",
-            "metrics": "⭐ 12848 / 🍴 2600",
+            "type": "Micro-SaaS / Ready Code (TypeScript)",
+            "metrics": "⭐ 124 / 🍴 10",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-08 04:48",
-            "link": "https://github.com/go-admin-team/go-admin"
+            "timestamp": "2026-12-08 17:39",
+            "link": "https://github.com/agustinusnathaniel/nextarter-tailwind"
         },
         {
             "id": "gh_real_4",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Python)",
-            "metrics": "⭐ 1013 / 🍴 204",
+            "type": "Micro-SaaS / Ready Code (PHP)",
+            "metrics": "⭐ 48 / 🍴 10",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-08 04:48",
-            "link": "https://github.com/pytorch/helion"
+            "timestamp": "2026-12-08 17:39",
+            "link": "https://github.com/Ercogx/laravel-filament-starter-kit"
         },
         {
             "id": "gh_real_5",
-            "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (TypeScript)",
-            "metrics": "⭐ 2068 / 🍴 1356",
-            "price": "$150 - $650",
-            "potential": "High (Ready to Launch)",
-            "category": "code",
-            "timestamp": "2026-12-08 04:48",
-            "link": "https://github.com/scaffold-eth/scaffold-eth-2"
-        },
-        {
-            "id": "gh_real_6",
             "platform": "GitHub / Open Source",
             "type": "Micro-SaaS / Ready Code (TypeScript)",
             "metrics": "⭐ 43 / 🍴 10",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-08 04:48",
-            "link": "https://github.com/JinPen-G/Zelo"
+            "timestamp": "2026-12-08 17:39",
+            "link": "https://github.com/jenssenc/Zelo"
+        },
+        {
+            "id": "gh_real_6",
+            "platform": "GitHub / Open Source",
+            "type": "Micro-SaaS / Ready Code (C#)",
+            "metrics": "⭐ 84 / 🍴 11",
+            "price": "$150 - $650",
+            "potential": "High (Ready to Launch)",
+            "category": "code",
+            "timestamp": "2026-12-08 17:39",
+            "link": "https://github.com/buvinghausen/TaskTupleAwaiter"
         },
         {
             "id": "gh_real_7",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (CSS)",
-            "metrics": "⭐ 857 / 🍴 27",
+            "type": "Micro-SaaS / Ready Code (TypeScript)",
+            "metrics": "⭐ 1023 / 🍴 99",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-08 04:48",
-            "link": "https://github.com/lazaronixon/css-zero"
+            "timestamp": "2026-12-08 17:39",
+            "link": "https://github.com/darkroomengineering/satus"
         },
         {
             "id": "gh_real_8",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Python)",
-            "metrics": "⭐ 42 / 🍴 8",
+            "type": "Micro-SaaS / Ready Code (Ruby)",
+            "metrics": "⭐ 48 / 🍴 12",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-08 04:48",
-            "link": "https://github.com/LeeYudok/agents-scaffold"
+            "timestamp": "2026-12-08 17:39",
+            "link": "https://github.com/guideline-tech/subroutine"
         },
         {
             "id": "dom_live_1",
@@ -98,7 +98,7 @@
             "price": "$140",
             "potential": "$1,200+",
             "category": "domain",
-            "timestamp": "2026-12-08 04:48",
+            "timestamp": "2026-12-08 17:39",
             "link": "https://sedo.com"
         },
         {
@@ -109,7 +109,7 @@
             "price": "$290",
             "potential": "$2,500+",
             "category": "domain",
-            "timestamp": "2026-12-08 04:48",
+            "timestamp": "2026-12-08 17:39",
             "link": "https://sedo.com"
         },
         {
@@ -120,7 +120,7 @@
             "price": "$210",
             "potential": "$1,800+",
             "category": "domain",
-            "timestamp": "2026-12-08 04:48",
+            "timestamp": "2026-12-08 17:39",
             "link": "https://afternic.com"
         },
         {
@@ -131,7 +131,7 @@
             "price": "$480",
             "potential": "$3,500+",
             "category": "saas",
-            "timestamp": "2026-12-08 04:48",
+            "timestamp": "2026-12-08 17:39",
             "link": "https://flippa.com"
         },
         {
@@ -142,7 +142,7 @@
             "price": "$850",
             "potential": "$6,000+",
             "category": "saas",
-            "timestamp": "2026-12-08 04:48",
+            "timestamp": "2026-12-08 17:39",
             "link": "https://acquire.com"
         }
     ]
