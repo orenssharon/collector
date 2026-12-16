@@ -1,94 +1,94 @@
 {
-    "last_updated": "2026-12-16 13:10:30",
+    "last_updated": "2026-12-16 22:01:59",
     "total_deals": 13,
     "deals": [
         {
             "id": "gh_real_1",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (TypeScript)",
-            "metrics": "⭐ 448 / 🍴 103",
+            "type": "Micro-SaaS / Ready Code (Ruby)",
+            "metrics": "⭐ 254 / 🍴 36",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-16 13:10",
-            "link": "https://github.com/saasyland/saasyland.com"
+            "timestamp": "2026-12-16 22:01",
+            "link": "https://github.com/yshmarov/moneygun"
         },
         {
             "id": "gh_real_2",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (TypeScript)",
-            "metrics": "⭐ 5056 / 🍴 428",
+            "type": "Micro-SaaS / Ready Code (Python)",
+            "metrics": "⭐ 1018 / 🍴 212",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-16 13:10",
-            "link": "https://github.com/web-infra-dev/modern.js"
+            "timestamp": "2026-12-16 22:01",
+            "link": "https://github.com/pytorch/helion"
         },
         {
             "id": "gh_real_3",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Python)",
-            "metrics": "⭐ 1018 / 🍴 211",
+            "type": "Micro-SaaS / Ready Code (PHP)",
+            "metrics": "⭐ 212 / 🍴 54",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-16 13:10",
-            "link": "https://github.com/pytorch/helion"
+            "timestamp": "2026-12-16 22:01",
+            "link": "https://github.com/liberusoftware/project-boilerplate-laravel-php-filament"
         },
         {
             "id": "gh_real_4",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (PHP)",
-            "metrics": "⭐ 133 / 🍴 31",
+            "type": "Micro-SaaS / Ready Code (Elixir)",
+            "metrics": "⭐ 49 / 🍴 16",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-16 13:10",
-            "link": "https://github.com/drevops/vortex"
+            "timestamp": "2026-12-16 22:01",
+            "link": "https://github.com/saleyn/typedstruct"
         },
         {
             "id": "gh_real_5",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (TypeScript)",
-            "metrics": "⭐ 3035 / 🍴 434",
+            "type": "Micro-SaaS / Ready Code (None)",
+            "metrics": "⭐ 406 / 🍴 156",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-16 13:10",
-            "link": "https://github.com/apptension/saas-boilerplate"
+            "timestamp": "2026-12-16 22:01",
+            "link": "https://github.com/juancarlospaco/awesome-streaming-tools"
         },
         {
             "id": "gh_real_6",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (TypeScript)",
-            "metrics": "⭐ 255 / 🍴 164",
+            "type": "Micro-SaaS / Ready Code (PHP)",
+            "metrics": "⭐ 37 / 🍴 5",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-16 13:10",
-            "link": "https://github.com/custom-cards/boilerplate-card"
+            "timestamp": "2026-12-16 22:01",
+            "link": "https://github.com/karpovigorok/subkit"
         },
         {
             "id": "gh_real_7",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Kotlin)",
-            "metrics": "⭐ 329 / 🍴 48",
+            "type": "Micro-SaaS / Ready Code (Java)",
+            "metrics": "⭐ 35 / 🍴 7",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-16 13:10",
-            "link": "https://github.com/bufferapp/clean-architecture-koin-boilerplate"
+            "timestamp": "2026-12-16 22:01",
+            "link": "https://github.com/vertigo-io/vertigo-core"
         },
         {
             "id": "gh_real_8",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Kotlin)",
-            "metrics": "⭐ 1276 / 🍴 163",
+            "type": "Micro-SaaS / Ready Code (C#)",
+            "metrics": "⭐ 6881 / 🍴 2016",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2026-12-16 13:10",
-            "link": "https://github.com/bufferapp/clean-architecture-components-boilerplate"
+            "timestamp": "2026-12-16 22:01",
+            "link": "https://github.com/fullstackhero/dotnet-starter-kit"
         },
         {
             "id": "dom_live_1",
@@ -98,7 +98,7 @@
             "price": "$140",
             "potential": "$1,200+",
             "category": "domain",
-            "timestamp": "2026-12-16 13:10",
+            "timestamp": "2026-12-16 22:01",
             "link": "https://sedo.com"
         },
         {
@@ -109,7 +109,7 @@
             "price": "$290",
             "potential": "$2,500+",
             "category": "domain",
-            "timestamp": "2026-12-16 13:10",
+            "timestamp": "2026-12-16 22:01",
             "link": "https://sedo.com"
         },
         {
@@ -120,7 +120,7 @@
             "price": "$210",
             "potential": "$1,800+",
             "category": "domain",
-            "timestamp": "2026-12-16 13:10",
+            "timestamp": "2026-12-16 22:01",
             "link": "https://afternic.com"
         },
         {
@@ -131,7 +131,7 @@
             "price": "$480",
             "potential": "$3,500+",
             "category": "saas",
-            "timestamp": "2026-12-16 13:10",
+            "timestamp": "2026-12-16 22:01",
             "link": "https://flippa.com"
         },
         {
@@ -142,7 +142,7 @@
             "price": "$850",
             "potential": "$6,000+",
             "category": "saas",
-            "timestamp": "2026-12-16 13:10",
+            "timestamp": "2026-12-16 22:01",
             "link": "https://acquire.com"
         }
     ]
