@@ -1,17 +1,17 @@
 {
-    "last_updated": "2027-01-01 09:18:03",
+    "last_updated": "2027-01-01 17:56:07",
     "total_deals": 13,
     "deals": [
         {
             "id": "gh_real_1",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (JavaScript)",
-            "metrics": "⭐ 57734 / 🍴 12185",
+            "type": "Micro-SaaS / Ready Code (PHP)",
+            "metrics": "⭐ 33 / 🍴 2",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2027-01-01 09:18",
-            "link": "https://github.com/h5bp/html5-boilerplate"
+            "timestamp": "2027-01-01 17:56",
+            "link": "https://github.com/jeffersongoncalves/filakitv5"
         },
         {
             "id": "gh_real_2",
@@ -21,74 +21,74 @@
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2027-01-01 09:18",
+            "timestamp": "2027-01-01 17:56",
             "link": "https://github.com/spy4x/seed"
         },
         {
             "id": "gh_real_3",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (HTML)",
-            "metrics": "⭐ 68 / 🍴 0",
+            "type": "Micro-SaaS / Ready Code (TypeScript)",
+            "metrics": "⭐ 110 / 🍴 12",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2027-01-01 09:18",
-            "link": "https://github.com/felixscd/Roblox-Project-Foundation"
+            "timestamp": "2027-01-01 17:56",
+            "link": "https://github.com/fridzema/oxide-dock"
         },
         {
             "id": "gh_real_4",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Kotlin)",
-            "metrics": "⭐ 1045 / 🍴 102",
+            "type": "Micro-SaaS / Ready Code (TypeScript)",
+            "metrics": "⭐ 23755 / 🍴 4188",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2027-01-01 09:18",
-            "link": "https://github.com/sksamuel/hoplite"
+            "timestamp": "2027-01-01 17:56",
+            "link": "https://github.com/kriasoft/react-starter-kit"
         },
         {
             "id": "gh_real_5",
             "platform": "GitHub / Open Source",
             "type": "Micro-SaaS / Ready Code (TypeScript)",
-            "metrics": "⭐ 401 / 🍴 98",
+            "metrics": "⭐ 44 / 🍴 5",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2027-01-01 09:18",
-            "link": "https://github.com/mikemajesty/nestjs-microservice-boilerplate-api"
+            "timestamp": "2027-01-01 17:56",
+            "link": "https://github.com/boringstack-xyz/boringstack"
         },
         {
             "id": "gh_real_6",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Makefile)",
-            "metrics": "⭐ 90 / 🍴 43",
+            "type": "Micro-SaaS / Ready Code (JavaScript)",
+            "metrics": "⭐ 35 / 🍴 8",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2027-01-01 09:18",
-            "link": "https://github.com/pulumi/pulumi-tf-provider-boilerplate"
+            "timestamp": "2027-01-01 17:56",
+            "link": "https://github.com/svierk/salesforce-devops-starter-kit"
         },
         {
             "id": "gh_real_7",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (Just)",
-            "metrics": "⭐ 79 / 🍴 24",
+            "type": "Micro-SaaS / Ready Code (TypeScript)",
+            "metrics": "⭐ 171 / 🍴 16",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2027-01-01 09:18",
-            "link": "https://github.com/Justintime50/python-template"
+            "timestamp": "2027-01-01 17:56",
+            "link": "https://github.com/hirotaka/pragmatic-nuxt"
         },
         {
             "id": "gh_real_8",
             "platform": "GitHub / Open Source",
-            "type": "Micro-SaaS / Ready Code (TypeScript)",
-            "metrics": "⭐ 41739 / 🍴 6074",
+            "type": "Micro-SaaS / Ready Code (Python)",
+            "metrics": "⭐ 1027 / 🍴 216",
             "price": "$150 - $650",
             "potential": "High (Ready to Launch)",
             "category": "code",
-            "timestamp": "2027-01-01 09:18",
-            "link": "https://github.com/JCodesMore/ai-website-cloner-template"
+            "timestamp": "2027-01-01 17:56",
+            "link": "https://github.com/pytorch/helion"
         },
         {
             "id": "dom_live_1",
@@ -98,7 +98,7 @@
             "price": "$140",
             "potential": "$1,200+",
             "category": "domain",
-            "timestamp": "2027-01-01 09:18",
+            "timestamp": "2027-01-01 17:56",
             "link": "https://sedo.com"
         },
         {
@@ -109,7 +109,7 @@
             "price": "$290",
             "potential": "$2,500+",
             "category": "domain",
-            "timestamp": "2027-01-01 09:18",
+            "timestamp": "2027-01-01 17:56",
             "link": "https://sedo.com"
         },
         {
@@ -120,7 +120,7 @@
             "price": "$210",
             "potential": "$1,800+",
             "category": "domain",
-            "timestamp": "2027-01-01 09:18",
+            "timestamp": "2027-01-01 17:56",
             "link": "https://afternic.com"
         },
         {
@@ -131,7 +131,7 @@
             "price": "$480",
             "potential": "$3,500+",
             "category": "saas",
-            "timestamp": "2027-01-01 09:18",
+            "timestamp": "2027-01-01 17:56",
             "link": "https://flippa.com"
         },
         {
@@ -142,7 +142,7 @@
             "price": "$850",
             "potential": "$6,000+",
             "category": "saas",
-            "timestamp": "2027-01-01 09:18",
+            "timestamp": "2027-01-01 17:56",
             "link": "https://acquire.com"
         }
     ]
